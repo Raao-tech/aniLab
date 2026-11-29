@@ -1,0 +1,209 @@
+{
+  "titulo": "Aro · El viaje de tu muestra",
+  "formato": {
+    "calidad": "borrador",
+    "fps": 24
+  },
+  "escenario": "escenario_laboratorio",
+  "actores": [
+    {
+      "id": "gotita",
+      "asset": "mascota_gotita",
+      "posicion": [
+        -1.6,
+        -0.2
+      ],
+      "sobre": "suelo",
+      "mirando": "camara"
+    },
+    {
+      "id": "analizador",
+      "asset": "analizador",
+      "posicion": [
+        0.95,
+        1.65
+      ],
+      "sobre": "encimera",
+      "rotacion": -10
+    },
+    {
+      "id": "centrifuga",
+      "asset": "centrifuga",
+      "posicion": [
+        -0.45,
+        1.6
+      ],
+      "sobre": "encimera",
+      "rotacion": 12
+    },
+    {
+      "id": "gradilla",
+      "asset": "gradilla_tubos",
+      "posicion": [
+        0.12,
+        1.5
+      ],
+      "sobre": "encimera",
+      "rotacion": -6
+    },
+    {
+      "id": "microscopio",
+      "asset": "microscopio",
+      "posicion": [
+        -1.1,
+        1.6
+      ],
+      "sobre": "encimera",
+      "rotacion": 15
+    }
+  ],
+  "planos": [
+    {
+      "duracion": 2.5,
+      "camara": {
+        "encuadre": "medio",
+        "angulo": "frontal",
+        "altura": "normal",
+        "movimiento": "acercar",
+        "objetivo": "gotita"
+      },
+      "acciones": [
+        {
+          "actor": "gotita",
+          "accion": "saludar",
+          "inicio": 0.2,
+          "duracion": 2.0
+        }
+      ],
+      "texto": {
+        "contenido": "¿A dónde va tu muestra?",
+        "posicion": "arriba"
+      }
+    },
+    {
+      "duracion": 3.0,
+      "camara": {
+        "encuadre": "medio",
+        "angulo": "tres_cuartos_der",
+        "altura": "normal",
+        "movimiento": "seguir",
+        "objetivo": "gotita"
+      },
+      "acciones": [
+        {
+          "actor": "gotita",
+          "accion": "caminar_hasta",
+          "inicio": 0.0,
+          "duracion": 2.8,
+          "destino": "centrifuga"
+        }
+      ],
+      "texto": {
+        "contenido": "Paso 1: la centrífuga",
+        "posicion": "abajo"
+      }
+    },
+    {
+      "duracion": 2.5,
+      "camara": {
+        "encuadre": "medio",
+        "angulo": "lateral_der",
+        "altura": "normal",
+        "movimiento": "acercar",
+        "objetivo": [
+          "gotita",
+          "centrifuga"
+        ]
+      },
+      "acciones": [
+        {
+          "actor": "gotita",
+          "accion": "senalar",
+          "inicio": 0.0,
+          "duracion": 2.3,
+          "objetivo": "centrifuga"
+        },
+        {
+          "actor": "centrifuga",
+          "accion": "abrir",
+          "inicio": 0.6,
+          "duracion": 1.0
+        }
+      ]
+    },
+    {
+      "duracion": 3.0,
+      "camara": {
+        "encuadre": "medio",
+        "angulo": "tres_cuartos_der",
+        "altura": "normal",
+        "movimiento": "seguir",
+        "objetivo": "gotita"
+      },
+      "acciones": [
+        {
+          "actor": "gotita",
+          "accion": "caminar_hasta",
+          "inicio": 0.0,
+          "duracion": 2.8,
+          "destino": "analizador"
+        }
+      ],
+      "texto": {
+        "contenido": "Paso 2: el analizador",
+        "posicion": "abajo"
+      }
+    },
+    {
+      "duracion": 2.5,
+      "camara": {
+        "encuadre": "medio",
+        "angulo": "lateral_der",
+        "altura": "normal",
+        "movimiento": "fijo",
+        "objetivo": [
+          "gotita",
+          "analizador"
+        ]
+      },
+      "acciones": [
+        {
+          "actor": "gotita",
+          "accion": "senalar",
+          "inicio": 0.0,
+          "duracion": 2.3,
+          "objetivo": "analizador"
+        }
+      ]
+    },
+    {
+      "duracion": 2.5,
+      "camara": {
+        "encuadre": "medio",
+        "angulo": "frontal",
+        "altura": "normal",
+        "movimiento": "alejar",
+        "objetivo": "gotita"
+      },
+      "acciones": [
+        {
+          "actor": "gotita",
+          "accion": "girar_hacia",
+          "inicio": 0.0,
+          "duracion": 0.4,
+          "objetivo": "camara"
+        },
+        {
+          "actor": "gotita",
+          "accion": "celebrar",
+          "inicio": 0.5,
+          "duracion": 1.6
+        }
+      ],
+      "texto": {
+        "contenido": "En Aro cuidamos cada paso",
+        "posicion": "abajo"
+      }
+    }
+  ]
+}

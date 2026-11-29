@@ -1,0 +1,168 @@
+{
+  "titulo": "Gotita y la centrífuga",
+  "prompt_original": "Gotita camina hasta la centrífuga, la abre y celebra",
+  "formato": {
+    "calidad": "borrador",
+    "fps": 24
+  },
+  "escenario": "escenario_laboratorio",
+  "actores": [
+    {
+      "id": "gotita",
+      "asset": "mascota_gotita",
+      "posicion": [
+        1.0,
+        -0.5
+      ],
+      "sobre": "suelo",
+      "mirando": "camara"
+    },
+    {
+      "id": "centrifuga",
+      "asset": "centrifuga",
+      "posicion": [
+        -0.55,
+        1.6
+      ],
+      "sobre": "encimera",
+      "rotacion": 12
+    },
+    {
+      "id": "microscopio",
+      "asset": "microscopio",
+      "posicion": [
+        -1.15,
+        1.6
+      ],
+      "sobre": "encimera",
+      "rotacion": 15
+    },
+    {
+      "id": "gradilla",
+      "asset": "gradilla_tubos",
+      "posicion": [
+        0.15,
+        1.5
+      ],
+      "sobre": "encimera",
+      "rotacion": -6
+    },
+    {
+      "id": "analizador",
+      "asset": "analizador",
+      "posicion": [
+        1.0,
+        1.65
+      ],
+      "sobre": "encimera",
+      "rotacion": -10
+    }
+  ],
+  "planos": [
+    {
+      "duracion": 2.5,
+      "camara": {
+        "encuadre": "general",
+        "angulo": "frontal",
+        "movimiento": "acercar",
+        "objetivo": [
+          "gotita",
+          "centrifuga"
+        ]
+      },
+      "acciones": [
+        {
+          "actor": "gotita",
+          "accion": "saludar",
+          "inicio": 0.2,
+          "duracion": 2.0
+        }
+      ],
+      "texto": {
+        "contenido": "¿Qué le pasa a tu muestra de sangre?",
+        "posicion": "arriba"
+      }
+    },
+    {
+      "duracion": 3.5,
+      "camara": {
+        "encuadre": "medio",
+        "angulo": "tres_cuartos_der",
+        "movimiento": "seguir",
+        "objetivo": "gotita"
+      },
+      "acciones": [
+        {
+          "actor": "gotita",
+          "accion": "caminar_hasta",
+          "destino": "centrifuga",
+          "inicio": 0.0,
+          "duracion": 3.3
+        }
+      ],
+      "texto": {
+        "contenido": "Primero, ¡a la centrífuga!",
+        "posicion": "abajo"
+      }
+    },
+    {
+      "duracion": 2.5,
+      "camara": {
+        "encuadre": "medio",
+        "angulo": "lateral_der",
+        "altura": "normal",
+        "movimiento": "acercar",
+        "objetivo": [
+          "gotita",
+          "centrifuga"
+        ]
+      },
+      "acciones": [
+        {
+          "actor": "gotita",
+          "accion": "senalar",
+          "objetivo": "centrifuga",
+          "inicio": 0.0,
+          "duracion": 2.3
+        },
+        {
+          "actor": "centrifuga",
+          "accion": "abrir",
+          "inicio": 0.7,
+          "duracion": 1.0
+        }
+      ]
+    },
+    {
+      "duracion": 3.0,
+      "camara": {
+        "encuadre": "medio",
+        "angulo": "frontal",
+        "movimiento": "alejar",
+        "objetivo": [
+          "gotita",
+          "centrifuga"
+        ]
+      },
+      "acciones": [
+        {
+          "actor": "gotita",
+          "accion": "girar_hacia",
+          "objetivo": "camara",
+          "inicio": 0.0,
+          "duracion": 0.4
+        },
+        {
+          "actor": "gotita",
+          "accion": "celebrar",
+          "inicio": 0.5,
+          "duracion": 1.6
+        }
+      ],
+      "texto": {
+        "contenido": "Separamos el plasma en minutos",
+        "posicion": "abajo"
+      }
+    }
+  ]
+}

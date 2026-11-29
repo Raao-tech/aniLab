@@ -1,0 +1,3 @@
+Scripts con los que se generó el kit original de modelos (referencia).
+Para regenerarlo: copiar lib.py aquí y ejecutar build.py, build_mascota.py y build_escena.py
+(escriben en ./out/; luego copiar los .glb a recursos/modelos/).

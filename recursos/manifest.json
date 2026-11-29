@@ -1,0 +1,156 @@
+{
+  "version": 1,
+  "unidades": "metros",
+  "convencion": "Origen en la base del objeto. En Blender: Z arriba, frente hacia -Y. En glTF: Y arriba, frente hacia +Z.",
+  "assets": [
+    {
+      "id": "mascota_gotita",
+      "archivo": "modelos/mascota_gotita.glb",
+      "tipo": "personaje",
+      "descripcion": "Gotita, mascota del laboratorio: gota de sangre con guantes, credencial y zapatillas.",
+      "tamano_m": {
+        "ancho_x": 1.014,
+        "fondo_y": 0.723,
+        "alto_z": 1.143
+      },
+      "partes_animables": {},
+      "animaciones": [
+        "caminar",
+        "celebrar",
+        "idle",
+        "saludar",
+        "senalar"
+      ]
+    },
+    {
+      "id": "analizador",
+      "archivo": "modelos/analizador.glb",
+      "tipo": "equipo",
+      "descripcion": "Analizador clínico automático con pantalla táctil, bandeja de 8 tubos y placa en blanco para logo.",
+      "tamano_m": {
+        "ancho_x": 0.904,
+        "fondo_y": 0.635,
+        "alto_z": 0.71
+      },
+      "partes_animables": {
+        "analizador_placa_logo": "superficie para poner el logo (textura)",
+        "analizador_pantalla": "pantalla (se puede cambiar por una imagen/vídeo)"
+      }
+    },
+    {
+      "id": "centrifuga",
+      "archivo": "modelos/centrifuga.glb",
+      "tipo": "equipo",
+      "descripcion": "Centrífuga de mesa con tapa abatible y ventana.",
+      "tamano_m": {
+        "ancho_x": 0.419,
+        "fondo_y": 0.447,
+        "alto_z": 0.235
+      },
+      "partes_animables": {
+        "centrifuga_tapa": "tapa; pivota en la bisagra trasera (rotar en X para abrir)"
+      }
+    },
+    {
+      "id": "microscopio",
+      "archivo": "modelos/microscopio.glb",
+      "tipo": "equipo",
+      "descripcion": "Microscopio binocular con portaobjetos y muestra rosa.",
+      "tamano_m": {
+        "ancho_x": 0.17,
+        "fondo_y": 0.23,
+        "alto_z": 0.409
+      },
+      "partes_animables": {
+        "micro_revolver": "revólver de objetivos (girar en Z)",
+        "micro_platina": "platina"
+      }
+    },
+    {
+      "id": "micropipeta",
+      "archivo": "modelos/micropipeta.glb",
+      "tipo": "objeto",
+      "descripcion": "Micropipeta con punta amarilla; origen en la punta.",
+      "tamano_m": {
+        "ancho_x": 0.027,
+        "fondo_y": 0.053,
+        "alto_z": 0.268
+      },
+      "partes_animables": {}
+    },
+    {
+      "id": "gradilla_tubos",
+      "archivo": "modelos/gradilla_tubos.glb",
+      "tipo": "objeto",
+      "descripcion": "Gradilla con 6 tubos de colores (morado, rojo, celeste, verde, amarillo, gris).",
+      "tamano_m": {
+        "ancho_x": 0.156,
+        "fondo_y": 0.034,
+        "alto_z": 0.111
+      },
+      "partes_animables": {
+        "gradilla_tubo1_tapa": "tapa del tubo",
+        "gradilla_tubo2_tapa": "tapa del tubo",
+        "gradilla_tubo3_tapa": "tapa del tubo",
+        "gradilla_tubo4_tapa": "tapa del tubo",
+        "gradilla_tubo5_tapa": "tapa del tubo",
+        "gradilla_tubo6_tapa": "tapa del tubo"
+      }
+    },
+    {
+      "id": "tubo_ensayo",
+      "archivo": "modelos/tubo_ensayo.glb",
+      "tipo": "objeto",
+      "descripcion": "Tubo de extracción de sangre con tapa morada (EDTA).",
+      "tamano_m": {
+        "ancho_x": 0.017,
+        "fondo_y": 0.017,
+        "alto_z": 0.106
+      },
+      "partes_animables": {
+        "tubo_tapa": "tapa (se puede quitar)",
+        "tubo_liquido": "sangre (escalar en Z para cambiar el nivel)"
+      }
+    },
+    {
+      "id": "frasco_reactivo",
+      "archivo": "modelos/frasco_reactivo.glb",
+      "tipo": "objeto",
+      "descripcion": "Frasco de reactivo con etiqueta en blanco y tapa azul.",
+      "tamano_m": {
+        "ancho_x": 0.068,
+        "fondo_y": 0.068,
+        "alto_z": 0.149
+      },
+      "partes_animables": {
+        "frasco_reactivo_etiqueta": "etiqueta para textura"
+      }
+    },
+    {
+      "id": "escenario_laboratorio",
+      "archivo": "modelos/escenario_laboratorio.glb",
+      "tipo": "escenario",
+      "descripcion": "Laboratorio: bancada con armarios, estantes con frascos, ventana, reloj, planta y cartel en blanco. Encimera a 0.90 m; zona libre para personajes entre y=-1.5 y y=1.2.",
+      "tamano_m": {
+        "ancho_x": 8.0,
+        "fondo_y": 6.0,
+        "alto_z": 3.24
+      },
+      "partes_animables": {
+        "lab_cartel": "cartel para logo o infografía (textura)"
+      }
+    },
+    {
+      "id": "nevera_muestras",
+      "archivo": "modelos/nevera_muestras.glb",
+      "tipo": "equipo",
+      "descripcion": "Nevera vertical para muestras con puerta de cristal y estantes con botes de colores (va en el suelo, \"sobre\": \"suelo\")",
+      "tamano_m": {
+        "ancho_x": 0.705,
+        "fondo_y": 0.688,
+        "alto_z": 1.8
+      },
+      "partes_animables": {}
+    }
+  ]
+}

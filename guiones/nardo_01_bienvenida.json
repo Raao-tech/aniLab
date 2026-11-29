@@ -1,0 +1,175 @@
+{
+  "titulo": "Nardo · Bienvenida",
+  "formato": {
+    "calidad": "borrador",
+    "fps": 24
+  },
+  "escenario": "escenario_laboratorio",
+  "actores": [
+    {
+      "id": "gotita",
+      "asset": "mascota_gotita",
+      "posicion": [
+        -1.3,
+        -0.5
+      ],
+      "sobre": "suelo",
+      "mirando": "camara"
+    },
+    {
+      "id": "microscopio",
+      "asset": "microscopio",
+      "posicion": [
+        -0.25,
+        1.6
+      ],
+      "sobre": "encimera",
+      "rotacion": 0
+    },
+    {
+      "id": "frasco",
+      "asset": "frasco_reactivo",
+      "posicion": [
+        0.2,
+        1.55
+      ],
+      "sobre": "encimera",
+      "rotacion": 0
+    },
+    {
+      "id": "gradilla",
+      "asset": "gradilla_tubos",
+      "posicion": [
+        0.6,
+        1.5
+      ],
+      "sobre": "encimera",
+      "rotacion": -8
+    },
+    {
+      "id": "centrifuga",
+      "asset": "centrifuga",
+      "posicion": [
+        -1.05,
+        1.6
+      ],
+      "sobre": "encimera",
+      "rotacion": 15
+    },
+    {
+      "id": "analizador",
+      "asset": "analizador",
+      "posicion": [
+        1.6,
+        1.65
+      ],
+      "sobre": "encimera",
+      "rotacion": -15
+    }
+  ],
+  "planos": [
+    {
+      "duracion": 3.0,
+      "camara": {
+        "encuadre": "general",
+        "angulo": "frontal",
+        "altura": "picado",
+        "movimiento": "acercar",
+        "objetivo": [
+          "gotita",
+          "microscopio"
+        ]
+      },
+      "acciones": [
+        {
+          "actor": "gotita",
+          "accion": "saludar",
+          "inicio": 0.3,
+          "duracion": 2.2
+        }
+      ],
+      "texto": {
+        "contenido": "¡Hola desde Barinas!",
+        "posicion": "arriba"
+      }
+    },
+    {
+      "duracion": 3.5,
+      "camara": {
+        "encuadre": "medio",
+        "angulo": "tres_cuartos_der",
+        "altura": "normal",
+        "movimiento": "seguir",
+        "objetivo": "gotita"
+      },
+      "acciones": [
+        {
+          "actor": "gotita",
+          "accion": "caminar_hasta",
+          "inicio": 0.0,
+          "duracion": 3.3,
+          "destino": "microscopio"
+        }
+      ],
+      "texto": {
+        "contenido": "Bienvenido a Laboratorio Nardo",
+        "posicion": "abajo"
+      }
+    },
+    {
+      "duracion": 3.0,
+      "camara": {
+        "encuadre": "medio",
+        "angulo": "lateral_der",
+        "altura": "normal",
+        "movimiento": "acercar",
+        "objetivo": [
+          "gotita",
+          "microscopio"
+        ]
+      },
+      "acciones": [
+        {
+          "actor": "gotita",
+          "accion": "senalar",
+          "inicio": 0.2,
+          "duracion": 2.4,
+          "objetivo": "microscopio"
+        }
+      ],
+      "texto": {
+        "contenido": "Miramos cada detalle",
+        "posicion": "abajo"
+      }
+    },
+    {
+      "duracion": 2.5,
+      "camara": {
+        "encuadre": "medio",
+        "angulo": "frontal",
+        "altura": "normal",
+        "movimiento": "alejar",
+        "objetivo": "gotita"
+      },
+      "acciones": [
+        {
+          "actor": "gotita",
+          "accion": "girar_hacia",
+          "inicio": 0.0,
+          "duracion": 0.4,
+          "objetivo": "camara"
+        },
+        {
+          "actor": "gotita",
+          "accion": "celebrar",
+          "inicio": 0.5,
+          "duracion": 1.6
+        }
+      ],
+      "texto": {
+        "contenido": "Laboratorio Nardo · Barinas",
+        "posicion": "abajo"
+      }
+    }
+  ]
+}

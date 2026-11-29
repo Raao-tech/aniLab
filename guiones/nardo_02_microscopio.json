@@ -1,0 +1,171 @@
+{
+  "titulo": "Nardo · Bajo el microscopio",
+  "formato": {
+    "calidad": "borrador",
+    "fps": 24
+  },
+  "escenario": "escenario_laboratorio",
+  "actores": [
+    {
+      "id": "gotita",
+      "asset": "mascota_gotita",
+      "posicion": [
+        -0.7,
+        0.3
+      ],
+      "sobre": "suelo",
+      "mirando": "camara"
+    },
+    {
+      "id": "microscopio",
+      "asset": "microscopio",
+      "posicion": [
+        -0.25,
+        1.6
+      ],
+      "sobre": "encimera",
+      "rotacion": 0
+    },
+    {
+      "id": "frasco",
+      "asset": "frasco_reactivo",
+      "posicion": [
+        0.2,
+        1.55
+      ],
+      "sobre": "encimera",
+      "rotacion": 0
+    },
+    {
+      "id": "gradilla",
+      "asset": "gradilla_tubos",
+      "posicion": [
+        0.6,
+        1.5
+      ],
+      "sobre": "encimera",
+      "rotacion": -8
+    },
+    {
+      "id": "centrifuga",
+      "asset": "centrifuga",
+      "posicion": [
+        -1.05,
+        1.6
+      ],
+      "sobre": "encimera",
+      "rotacion": 15
+    },
+    {
+      "id": "analizador",
+      "asset": "analizador",
+      "posicion": [
+        1.6,
+        1.65
+      ],
+      "sobre": "encimera",
+      "rotacion": -15
+    }
+  ],
+  "planos": [
+    {
+      "duracion": 2.5,
+      "camara": {
+        "encuadre": "primer_plano",
+        "angulo": "tres_cuartos_der",
+        "altura": "picado",
+        "movimiento": "acercar",
+        "objetivo": "microscopio"
+      },
+      "acciones": [
+        {
+          "actor": "microscopio",
+          "accion": "aparecer",
+          "inicio": 0.3,
+          "duracion": 0.7
+        }
+      ],
+      "texto": {
+        "contenido": "¿Qué vemos en tu muestra?",
+        "posicion": "arriba"
+      }
+    },
+    {
+      "duracion": 3.0,
+      "camara": {
+        "encuadre": "medio",
+        "angulo": "frontal",
+        "altura": "normal",
+        "movimiento": "fijo",
+        "objetivo": [
+          "gotita",
+          "microscopio"
+        ]
+      },
+      "acciones": [
+        {
+          "actor": "gotita",
+          "accion": "caminar_hasta",
+          "inicio": 0.0,
+          "duracion": 2.6,
+          "destino": "microscopio"
+        }
+      ]
+    },
+    {
+      "duracion": 3.0,
+      "camara": {
+        "encuadre": "medio",
+        "angulo": "lateral_der",
+        "altura": "normal",
+        "movimiento": "orbita",
+        "objetivo": [
+          "gotita",
+          "microscopio"
+        ]
+      },
+      "acciones": [
+        {
+          "actor": "gotita",
+          "accion": "senalar",
+          "inicio": 0.0,
+          "duracion": 2.6,
+          "objetivo": "microscopio"
+        }
+      ],
+      "texto": {
+        "contenido": "Cada célula cuenta una historia",
+        "posicion": "abajo"
+      }
+    },
+    {
+      "duracion": 3.0,
+      "camara": {
+        "encuadre": "medio",
+        "angulo": "frontal",
+        "altura": "normal",
+        "movimiento": "alejar",
+        "objetivo": "gotita"
+      },
+      "acciones": [
+        {
+          "actor": "gotita",
+          "accion": "girar_hacia",
+          "inicio": 0.0,
+          "duracion": 0.4,
+          "objetivo": "camara"
+        },
+        {
+          "actor": "gotita",
+          "accion": "celebrar",
+          "inicio": 0.6,
+          "duracion": 1.6
+        }
+      ],
+      "texto": {
+        "contenido": "En Nardo la leemos por ti",
+        "posicion": "abajo"
+      }
+    }
+  ]
+}
